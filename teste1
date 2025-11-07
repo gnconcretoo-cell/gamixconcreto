@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gamix Concreto e Bomba</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Gamix Concreto e Bomba</h1>
+      <nav>
+        <a href="#sobre">Quem Somos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#obras">Obras</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h2>Concreto forte. Entrega rápida. Confiança que sustenta sua obra.</h2>
+      <a href="https://wa.me/5511911439407" class="botao">Fale pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="sobre" class="container">
+    <h2>Quem Somos</h2>
+    <p>A Gamix Concreto e Bomba atua com excelência na entrega de concreto usinado e bombeado para obras em toda a região oeste de São Paulo. Com frota própria, equipe especializada e compromisso com a qualidade, garantimos agilidade e segurança em cada entrega.</p>
+  </section>
+
+  <section id="servicos" class="container">
+    <h2>Serviços</h2>
+    <ul>
+      <li>Concreto Usinado</li>
+      <li>Concreto Bombeado</li>
+      <li>Entrega para obras residenciais e comerciais</li>
+    </ul>
+  </section>
+
+  <section id="obras" class="container">
+    <h2>Obras Realizadas</h2>
+    <p>Atendemos as cidades de Itapevi, Carapicuíba, Osasco, Barueri, Santana de Parnaíba e Cotia.</p>
+  </section>
+
+  <section id="contato" class="container">
+    <h2>Contato</h2>
+    <p>📞 Telefone/WhatsApp: <a href="https://wa.me/5511911439407">11 91143-9407</a></p>
+    <p>📍 Endereço: Av. Leda Pantalena, 1712A – Itapevi/SP</p>
+    <p>🕒 Atendimento: Segunda a sábado, das 7h às 18h</p>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Gamix Concreto e Bomba</p>
+    </div>
+  </footer>
+</body>
+</html>
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  background: #2c2c2c;
+  color: #fff;
+  padding: 20px 0;
+}
+
+header h1 {
+  margin: 0;
+  text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 15px;
+  color: #ffc107;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.banner {
+  background: #ffc107;
+  color: #000;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.botao {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #2c2c2c;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.botao:hover {
+  background: #000;
+}
+
+section {
+  background: #fff;
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+section h2 {
+  color: #2c2c2c;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+footer {
+  background: #2c2c2c;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+}
